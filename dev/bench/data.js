@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796035560669,
+  "lastUpdate": 1796202445338,
   "repoUrl": "https://github.com/tolkonepiu/zdotdir",
   "entries": {
     "macOS": [
@@ -9456,6 +9456,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "exit_time_ms",
             "value": 37.841,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "8f5de23e8b3b00c5b2d52500f733fb84241fb299",
+          "message": "chore(deps): update mattmc3/ez-compinit digest to efea5ac (#168)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-02T17:06:27+08:00",
+          "tree_id": "df4e764d04559fa408c5f50e2db1a0a81d43b06d",
+          "url": "https://github.com/tolkonepiu/zdotdir/commit/8f5de23e8b3b00c5b2d52500f733fb84241fb299"
+        },
+        "date": 1796202443788,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first_prompt_lag_ms",
+            "value": 21.435,
+            "unit": "ms"
+          },
+          {
+            "name": "first_command_lag_ms",
+            "value": 88.479,
+            "unit": "ms"
+          },
+          {
+            "name": "command_lag_ms",
+            "value": 22.49,
+            "unit": "ms"
+          },
+          {
+            "name": "input_lag_ms",
+            "value": 5.951,
+            "unit": "ms"
+          },
+          {
+            "name": "exit_time_ms",
+            "value": 34.79,
             "unit": "ms"
           }
         ]
