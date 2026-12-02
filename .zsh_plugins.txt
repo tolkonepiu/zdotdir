@@ -4,7 +4,7 @@
 #
 
 # Completions
-mattmc3/ez-compinit branch:main pin:5c9b6da88a463573e26e6846ff164026640ef2f6
+mattmc3/ez-compinit branch:main pin:efea5accf021f06933a718b6ccc81421f68498d6
 zsh-users/zsh-completions branch:master pin:80894dac232285a66df20c75ad21310640ffcb7d kind:fpath path:src
 
 # Prompt
