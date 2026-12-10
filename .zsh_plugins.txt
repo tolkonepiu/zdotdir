@@ -8,7 +8,7 @@ mattmc3/ez-compinit branch:main pin:efea5accf021f06933a718b6ccc81421f68498d6
 zsh-users/zsh-completions branch:master pin:cd09686037aaaaf5fa13f820d69461f98fa7b6fe kind:fpath path:src
 
 # Prompt
-romkatv/powerlevel10k branch:master pin:610ca4e33874c424acf85b3a533b0a63ba92dfdb
+romkatv/powerlevel10k branch:master pin:00919c410b0b831044202028b0d77caa1a3a2f5a
 tolkonepiu/catppuccin-powerlevel10k-themes branch:main pin:71af4ed21b9f04628a34d4ed4c1cb307cbd024c7
 
 # Aliases
