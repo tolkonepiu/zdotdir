@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796875735631,
+  "lastUpdate": 1796927770165,
   "repoUrl": "https://github.com/tolkonepiu/zdotdir",
   "entries": {
     "macOS": [
@@ -9995,6 +9995,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "exit_time_ms",
             "value": 53.266,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "929ce9d3b0e584c0417946ed85a12f0e63515ab4",
+          "message": "chore(deps): update romkatv/powerlevel10k digest to 00919c4 (#181)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-10T18:35:04Z",
+          "tree_id": "5a9fcc0fd4f2c04728f6f7c2d0ed3cb3dcd9237c",
+          "url": "https://github.com/tolkonepiu/zdotdir/commit/929ce9d3b0e584c0417946ed85a12f0e63515ab4"
+        },
+        "date": 1796927769088,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first_prompt_lag_ms",
+            "value": 25.546,
+            "unit": "ms"
+          },
+          {
+            "name": "first_command_lag_ms",
+            "value": 108.902,
+            "unit": "ms"
+          },
+          {
+            "name": "command_lag_ms",
+            "value": 20.512,
+            "unit": "ms"
+          },
+          {
+            "name": "input_lag_ms",
+            "value": 6.943,
+            "unit": "ms"
+          },
+          {
+            "name": "exit_time_ms",
+            "value": 40.313,
             "unit": "ms"
           }
         ]
