@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1796960846528,
+  "lastUpdate": 1797180468464,
   "repoUrl": "https://github.com/tolkonepiu/zdotdir",
   "entries": {
     "macOS": [
@@ -10093,6 +10093,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "exit_time_ms",
             "value": 40.62,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "bb2d577e26fea1925c042d023ecba5da935d0695",
+          "message": "chore(deps): update ohmyzsh/ohmyzsh digest to 102f98a (#184)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-13T16:41:34Z",
+          "tree_id": "1c32469062ebf07ef94bb11f30b5db8d3be056f1",
+          "url": "https://github.com/tolkonepiu/zdotdir/commit/bb2d577e26fea1925c042d023ecba5da935d0695"
+        },
+        "date": 1797180467253,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first_prompt_lag_ms",
+            "value": 25.063,
+            "unit": "ms"
+          },
+          {
+            "name": "first_command_lag_ms",
+            "value": 100.872,
+            "unit": "ms"
+          },
+          {
+            "name": "command_lag_ms",
+            "value": 24.819,
+            "unit": "ms"
+          },
+          {
+            "name": "input_lag_ms",
+            "value": 7.061,
+            "unit": "ms"
+          },
+          {
+            "name": "exit_time_ms",
+            "value": 50,
             "unit": "ms"
           }
         ]
