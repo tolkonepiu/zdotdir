@@ -5,7 +5,7 @@
 
 # Completions
 mattmc3/ez-compinit branch:main pin:efea5accf021f06933a718b6ccc81421f68498d6
-zsh-users/zsh-completions branch:master pin:679bff94cdb7ff19cdc97b13dafdc1d57ff9fcca kind:fpath path:src
+zsh-users/zsh-completions branch:master pin:5ba9d709dc8995a18e9c9e7278558e550c833496 kind:fpath path:src
 
 # Prompt
 romkatv/powerlevel10k branch:master pin:00919c410b0b831044202028b0d77caa1a3a2f5a
