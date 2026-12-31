@@ -13,10 +13,10 @@ tolkonepiu/catppuccin-powerlevel10k-themes branch:main pin:71af4ed21b9f04628a34d
 
 # Aliases
 djui/alias-tips branch:master pin:41cb143ccc3b8cc444bf20257276cb43275f65c4 kind:defer
-ohmyzsh/ohmyzsh branch:master pin:7637d03b47ebfc110d42d89eb76f5cf6a0a8b096 path:plugins/aliases kind:defer
-ohmyzsh/ohmyzsh branch:master pin:7637d03b47ebfc110d42d89eb76f5cf6a0a8b096 path:plugins/brew kind:defer conditional:is-macos
-ohmyzsh/ohmyzsh branch:master pin:7637d03b47ebfc110d42d89eb76f5cf6a0a8b096 path:plugins/git kind:defer
-ohmyzsh/ohmyzsh branch:master pin:7637d03b47ebfc110d42d89eb76f5cf6a0a8b096 path:plugins/kubectl kind:defer
+ohmyzsh/ohmyzsh branch:master pin:632ed7fc4db05c69070e0aae261a16c0401ce89a path:plugins/aliases kind:defer
+ohmyzsh/ohmyzsh branch:master pin:632ed7fc4db05c69070e0aae261a16c0401ce89a path:plugins/brew kind:defer conditional:is-macos
+ohmyzsh/ohmyzsh branch:master pin:632ed7fc4db05c69070e0aae261a16c0401ce89a path:plugins/git kind:defer
+ohmyzsh/ohmyzsh branch:master pin:632ed7fc4db05c69070e0aae261a16c0401ce89a path:plugins/kubectl kind:defer
 
 # Utilities
 romkatv/zsh-bench branch:master pin:28b1b1bc888159f0a2cf50f9d29381758341aba1 kind:path
