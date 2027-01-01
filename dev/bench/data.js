@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798717149552,
+  "lastUpdate": 1798807011729,
   "repoUrl": "https://github.com/tolkonepiu/zdotdir",
   "entries": {
     "macOS": [
@@ -10730,6 +10730,55 @@ window.BENCHMARK_DATA = {
           {
             "name": "exit_time_ms",
             "value": 42.03,
+            "unit": "ms"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "email": "29139614+renovate[bot]@users.noreply.github.com",
+            "name": "renovate[bot]",
+            "username": "renovate[bot]"
+          },
+          "committer": {
+            "email": "noreply@github.com",
+            "name": "GitHub",
+            "username": "web-flow"
+          },
+          "distinct": true,
+          "id": "89b9900fbdf7c090ab3e15bee2d23f5cd343d99a",
+          "message": "chore(deps): update zsh-users/zsh-completions digest to 642da3a (#204)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
+          "timestamp": "2027-01-01T12:35:53Z",
+          "tree_id": "c9e053f49b2fa063fb4792f6e8472b98625b5ac7",
+          "url": "https://github.com/tolkonepiu/zdotdir/commit/89b9900fbdf7c090ab3e15bee2d23f5cd343d99a"
+        },
+        "date": 1798807010735,
+        "tool": "customSmallerIsBetter",
+        "benches": [
+          {
+            "name": "first_prompt_lag_ms",
+            "value": 20.951,
+            "unit": "ms"
+          },
+          {
+            "name": "first_command_lag_ms",
+            "value": 82.699,
+            "unit": "ms"
+          },
+          {
+            "name": "command_lag_ms",
+            "value": 18.058,
+            "unit": "ms"
+          },
+          {
+            "name": "input_lag_ms",
+            "value": 5.592,
+            "unit": "ms"
+          },
+          {
+            "name": "exit_time_ms",
+            "value": 35.496,
             "unit": "ms"
           }
         ]
